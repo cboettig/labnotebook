@@ -61,4 +61,14 @@ top of `make_2pg_vita.py`.
 
 ### ORCID
 
-Publications missing from ORCID (0000-0002-1642-628X) are listed in `static/files/orcid-missing-works.txt`. These must be added manually through the ORCID web interface (Search & Link via CrossRef) since we do not have API-based write access.
+After adding publications, check that they are on the ORCID record (0000-0002-1642-628X):
+
+```sh
+python3 static/files/check_orcid.py /tmp/orcid-missing.bib
+```
+
+The script compares the DOIs in `assets/includes/publications.md` with the works on ORCID, using ORCID's public read API (no login needed), and lists any CV paper that is missing. For those it writes a BibTeX file from doi.org metadata. Upload that file on orcid.org under **Works → Add → Import BibTeX**, then run the script again to confirm.
+
+ORCID's public API can only read a record. Adding works through the API needs ORCID Member API credentials, which we do not have, so the upload goes through the web interface. Crossref adds new papers to ORCID automatically only when the publisher's metadata includes the ORCID iD, so some papers arrive on their own and others do not.
+
+ORCID's BibTeX importer is stricter than BibTeX itself. It rejects bare values such as `month=July`, which doi.org's own BibTeX output contains, so the script writes every value in braces, leaves out the month and keeps the DOI.
