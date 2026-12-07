@@ -1,3 +1,18 @@
+- 78\. Lucia S. Layritz, __Carl Boettiger__, Ilya Pavlyukevich, Christian Kuehn, and Anja Rammig (2026).
+    Apparent bistability masks resilience in the boreal forest.
+    _Proceedings of the National Academy of Sciences_ 123(49), e2621377123.
+    [doi:10.1073/pnas.2621377123](https://doi.org/10.1073/pnas.2621377123)
+
+- 77\. Diego Ellis-Soto, Liam U. Taylor, Elizabeth Edson, Avery Hill, Christopher J. Schell, __Carl Boettiger__, and Rebecca F. Johnson (2026).
+    Global monitoring of wildlife mortality through participatory science in near-real time.
+    _Frontiers in Ecology and the Environment_, e70087.
+    [doi:10.1002/fee.70087](https://doi.org/10.1002/fee.70087)
+
+- 76\. Lucia S. Layritz, M. Anand, J. E. Kim, B. F. Meyer, K. Gregor, T. A. M. Pugh, __Carl Boettiger__, A. Buras, and Anja Rammig (2026).
+    Warming drives large-scale shifts in post-disturbance vegetation dynamics and expansion of deciduous trees in the boreal forest in a dynamic vegetation model.
+    _Journal of Geophysical Research: Biogeosciences_ 131(8), e2025JG009176.
+    [doi:10.1029/2025JG009176](https://doi.org/10.1029/2025JG009176)
+
 - 75\. Cassidy K. Buhler, Fernando Pérez, and __Carl Boettiger__ (2026).
     Why scientists should lead the shift away from AI mega data centres.
     _Nature_ 656(8127), 296-298.

@@ -11,8 +11,11 @@
 
 # Selected Publications
 
-*18 of 75 peer-reviewed publications; full list at [carlboettiger.info/vita](https://carlboettiger.info/vita.html)*
+*18 of 78 peer-reviewed publications; full list at [carlboettiger.info/vita](https://carlboettiger.info/vita.html)*
 
+- Layritz, **Boettiger**, Pavlyukevich et al. (2026). [Apparent bistability masks resilience in the boreal forest](https://doi.org/10.1073/pnas.2621377123). *Proceedings of the National Academy of Sciences*.
+- Ellis-Soto, Taylor, Edson, ... **Boettiger** et al. (2026). [Global monitoring of wildlife mortality through participatory science in near-real time](https://doi.org/10.1002/fee.70087). *Frontiers in Ecology and the Environment*.
+- Layritz, Anand, Kim, ... **Boettiger** et al. (2026). [Warming drives large-scale shifts in post-disturbance vegetation dynamics and expansion of deciduous trees in the boreal forest in a dynamic vegetation model](https://doi.org/10.1029/2025JG009176). *Journal of Geophysical Research: Biogeosciences*.
 - Buhler, Pérez, **Boettiger** (2026). [Why scientists should lead the shift away from AI mega data centres](https://doi.org/10.1038/d41586-026-02451-2). *Nature*.
 - Thomas, **Boettiger** (2026). [Cyberinfrastructure to support ecological forecasting challenges](https://doi.org/10.1002/ecs2.70682). *Ecosphere*.
 - Snow, Holdgraf, Sauthoff, ... **Boettiger** et al. (2026). [A path to better science through co-creation and open infrastructure](https://doi.org/10.1029/2025CN000295). *Perspectives of Earth and Space Scientists*.
@@ -28,9 +31,6 @@
 - Dietze, White, Abeyta, ... **Boettiger** et al. (2024). [Near-term ecological forecasting for climate change action](https://doi.org/10.1038/s41558-024-02182-0). *Nature Climate Change*.
 - Olsson, **Boettiger**, Carey et al. (2024). [Can you predict the future? A tutorial for the National Ecological Observatory Network Ecological Forecasting Challenge](https://doi.org/10.21105/jose.00259). *Journal of Open Source Education*.
 - Cattoni, South, Warne, ... **Boettiger** et al. (2024). [Revisiting Fishery Sustainability Targets](https://doi.org/10.1007/s11538-024-01352-7). *Bulletin of Mathematical Biology*.
-- Pottinger, Geyer, Biyani, ... **Boettiger** et al. (2024). [Pathways to reduce global plastic waste mismanagement and greenhouse gas emissions by 2050](https://doi.org/10.1126/science.adr3837). *Science*.
-- Wenk, Sauquet, Gallagher, ... **Boettiger** et al. (2024). [The AusTraits plant dictionary](https://doi.org/10.1038/s41597-024-03368-z). *Scientific Data*.
-- Chapman, Goldstein, Schell, ... **Boettiger** et al. (2024). [Biodiversity monitoring for a just planetary future](https://doi.org/10.1126/science.adh8874). *Science*.
 
 # Selected Grants
 
